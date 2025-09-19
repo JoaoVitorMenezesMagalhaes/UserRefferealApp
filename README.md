@@ -42,7 +42,7 @@ flutter pub get
 flutter create --platforms=web .
 
 # Run the app
-flutter run
+flutter run -d chrome
 ```
 
 ### 4. Set up AI Data Agent
